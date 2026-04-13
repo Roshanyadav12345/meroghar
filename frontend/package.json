@@ -1,0 +1,29 @@
+{
+  "name": "meroghar-frontend",
+  "version": "1.0.0",
+  "description": "Mero Ghar House Rental Platform — React Frontend",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "axios": "^1.6.2",
+    "chart.js": "^4.4.1",
+    "leaflet": "^1.9.4",
+    "react": "^18.2.0",
+    "react-chartjs-2": "^5.2.0",
+    "react-dom": "^18.2.0",
+    "react-leaflet": "^4.2.1",
+    "react-router-dom": "^6.21.1",
+    "socket.io-client": "^4.6.2",
+    "react-hot-toast": "^2.4.1",
+    "react-icons": "^4.12.0",
+    "date-fns": "^3.1.0"
+  },
+  "devDependencies": {
+    "@types/react": "^18.2.43",
+    "@vitejs/plugin-react": "^4.2.1",
+    "vite": "^5.0.8"
+  }
+}
